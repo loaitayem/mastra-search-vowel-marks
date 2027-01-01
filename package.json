@@ -1,0 +1,7 @@
+{
+  "name": "mastra-search-vowel-marks",
+  "private": true,
+  "type": "module",
+  "scripts": { "start": "node search.mjs" },
+  "dependencies": { "@mastra/core": "1.91.0" }
+}
